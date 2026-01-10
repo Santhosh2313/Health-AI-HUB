@@ -1,0 +1,8 @@
+{
+  "name": "HealthAI Hub",
+  "description": "A futuristic, AI-powered healthcare dashboard featuring mental health support, symptom analysis, and predictive wellness tracking using Gemini 3 models.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
